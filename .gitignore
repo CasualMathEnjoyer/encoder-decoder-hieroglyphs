@@ -1,0 +1,12 @@
+config.json
+*.plk
+processed_data_plk/
+__pycache__/
+*.pyc
+models/
+outputs/
+*.keras
+plots/
+optuna_study.db
+*.log
+nohup.out
